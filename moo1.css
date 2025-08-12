@@ -1,0 +1,42 @@
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fdf6f0;
+      color: #333;
+      padding-top: 70px; /* espacio para navbar fijo */
+    }
+    .navbar {
+      background-color: #ffb6b6;
+    }
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.8rem;
+      color: #6b2234
+    }
+    .section-title {
+      color: #d1495b;
+      margin-bottom: 1.5rem;
+    }
+    /* Animación imágenes */
+    .img-hover:hover {
+      transform: scale(1.1) rotate(3deg);
+      transition: transform 0.4s ease;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+      cursor: pointer;
+    }
+    /* Footer */
+    footer {
+      background-color: #ffb6b6;
+      color: #6b2234;
+      padding: 20px 0;
+      margin-top: 3rem;
+    }
+    footer a {
+      color: #6b2234;
+      text-decoration: none;
+      margin-right: 15px;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+
